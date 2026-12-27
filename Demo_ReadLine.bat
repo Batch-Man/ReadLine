@@ -5,7 +5,7 @@ cls
 REM Reading Name of file... for Title bar
 For /f "tokens=1,2* delims=_" %%A in ("%~n0") do (Set "_Title=%%~B")
 
-Title !_Title! Demo File - www.thebateam.org
+Title !_Title! Demo File - https://batch-man.com
 Cd Files
 Echo.
 Echo ----Current Data in Demo_File.txt--------
